@@ -3,8 +3,9 @@ import config from "@/config";
 
 interface Props {
   detailed?: boolean;
+  class?: string;
 }
-const { detailed = false } = Astro.props;
+const { detailed = false, class: className } = Astro.props;
 const { site, socials } = config;
 const icons = import.meta.glob<{
   default: (_props: Record<string, unknown>) => unknown;
@@ -27,6 +28,7 @@ const items = await Promise.all(
 <div
   class:list={[
     "not-prose",
+    className,
     detailed ? "contacts" : "flex flex-wrap items-center gap-1",
   ]}
 >
