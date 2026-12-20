@@ -62,6 +62,9 @@ interface FeaturesConfig {
 }
 
 interface SocialLink {
+  label?: string;
+  handle?: string;
+  copyable?: boolean;
   /**
    * Must match an SVG filename in src/assets/icons/socials/.
    * e.g. "github" -> src/assets/icons/socials/github.svg
