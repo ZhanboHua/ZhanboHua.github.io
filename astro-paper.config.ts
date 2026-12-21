@@ -33,6 +33,7 @@ export default defineAstroPaperConfig({
     { name: "x", label: "X", handle: "@zhanbohua", url: "https://x.com/zhanbohua" },
     { name: "github", label: "GitHub", handle: "ZhanboHua", url: "https://github.com/ZhanboHua" },
     { name: "wechat", label: "WeChat", handle: "Zhanbo_Hua", url: "/about/#wechat", copyable: true },
+    { name: "linkedin", label: "LinkedIn", handle: "Zane Hua", url: "https://www.linkedin.com/in/zane-hua-b50603376/" },
     { name: "mail", label: "Email", handle: "huazhanbo@gmail.com", url: "mailto:huazhanbo@gmail.com", copyable: true },
   ],
   shareLinks: [
